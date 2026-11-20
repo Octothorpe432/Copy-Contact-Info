@@ -1,0 +1,16 @@
+{
+  "name": "copy-contact-info",
+  "version": "2.5.0",
+  "private": true,
+  "description": "Firefox/Waterfox and Edge extension: right-click to copy an email address, phone number, or street address from plain text.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/detect.test.js && node tests/dom.test.js && node tests/edge.test.js && node tests/firefox-bg.test.js && node tests/page-examples.test.js",
+    "lint": "web-ext lint --source-dir . --ignore-files \"tests/**\" \"edge/**\" \"dist/**\" \"node_modules/**\" \".github/**\" \"build.py\" \"README.md\" \"LICENSE\" \"CHANGELOG.md\" \"package*.json\" \".gitignore\"",
+    "build": "python build.py"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.0",
+    "web-ext": "^10.0.0"
+  }
+}

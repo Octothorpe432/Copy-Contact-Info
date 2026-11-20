@@ -1,0 +1,34 @@
+{
+  "manifest_version": 2,
+  "name": "Copy Contact Info",
+  "version": "2.5.0",
+  "description": "Right-click to copy the email address, phone number, or street address under the mouse - even when it is plain text and not a link.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{7e2b94d1-6c5a-4f38-9a12-8b4e0d73c6f1}",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["menus", "clipboardWrite"],
+  "icons": {
+    "16": "icons/copy-16.png",
+    "32": "icons/copy-32.png",
+    "48": "icons/copy-48.png",
+    "96": "icons/copy-96.png"
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["detect.js", "content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ]
+}
