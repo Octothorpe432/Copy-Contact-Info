@@ -2,6 +2,13 @@
 
 Works in **Waterfox / Firefox** (Manifest V2, `.xpi`) and **Microsoft Edge** (Manifest V3, `.zip`; also loads in Chrome and other Chromium browsers). Both builds share the same detection code.
 
+# Screenshots
+<img width="1424" height="653" alt="Phone Numbers" src="https://github.com/user-attachments/assets/acbd4a29-4e5e-4c9c-92b5-d1b9eff98f9d" />
+<img width="773" height="995" alt="IP Addresses" src="https://github.com/user-attachments/assets/9fd8afd4-2c2c-4afa-80ea-bf7e379db485" />
+<img width="876" height="728" alt="Email Addresses" src="https://github.com/user-attachments/assets/6254e8ed-5f77-47dd-9ac3-36b1bed31257" />
+<img width="937" height="826" alt="Addresses" src="https://github.com/user-attachments/assets/fcb8b9c8-9f39-4e20-bec6-499e3369056f" />
+
+
 Waterfox already offers **Copy Email Address** when you right-click a `mailto:` link. Copy Contact Info
 fills the gaps: right-click an email address, phone number, or street address that is just text on the
 page and the matching command appears in the context menu. No selecting required.
