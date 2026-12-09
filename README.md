@@ -115,11 +115,6 @@ Nothing is collected, stored, or transmitted. Detection and copying happen local
 - `clipboardWrite` - copying the detected value.
 - Content script on all pages - needed to see what is under the mouse.
 
-## Extension ID
-
-The ID is still `waterfox-copy-tools@example.com` so this installs over 1.3.2 as an update. Don't change it
-if you submit future versions to AMO.
-
 ## License
 
 MIT - see `LICENSE`.
